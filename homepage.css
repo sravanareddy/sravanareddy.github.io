@@ -32,6 +32,14 @@ h1 {
   line-height: 1.2;
 }
 
+h2 {
+  margin: 2.25rem 0 0.9rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid #b4cdcd;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
 header p {
   margin: 0.25rem 0 1.5rem;
   font-size: 1.125rem;
@@ -55,6 +63,21 @@ main {
 
 main p {
   margin: 0 0 1.1rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 0.7rem 1.25rem;
+  margin: 0 0 1.1rem;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0;
 }
 
 a {
@@ -102,5 +125,13 @@ header a:hover {
 
   main {
     padding: 1.5rem 1rem 2rem;
+  }
+
+  dl {
+    display: block;
+  }
+
+  dd {
+    margin-bottom: 0.7rem;
   }
 }
